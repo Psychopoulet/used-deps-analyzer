@@ -11,12 +11,6 @@ module.exports = defineConfig({
         personnallinter
     },
     "extends": [ personnallinter.configs["js-back"] ],
-    "languageOptions": {
-        "globals": {
-            "afterAll": true,
-            "beforeAll": true
-        }
-    },
     "rules": {
         "no-unused-vars": "warn"
     }
