@@ -19,8 +19,8 @@
 
   "scripts": {
 
-    "install-prod": "bun install --production",
-    "install-dev": "bun install && bunx husky",
+    "install-prod": "bun install --production && bun audit fix --production",
+    "install-dev": "bun install && bun audit fix && bunx husky",
 
     "lint-bin": "bunx eslint --config .eslintrc-bin.js --ext .js,.cjs,.mjs \"./bin/**/*\"",
     "lint-back": "bunx eslint --config .eslintrc-back.js --ext .ts,.cts,.mts \"./lib/src/**/*\"",
